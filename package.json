@@ -2,11 +2,16 @@
   "name": "hako-next",
   "version": "0.1.0",
   "private": true,
+  "packageManager": "npm@10.8.2",
+  "engines": {
+    "node": ">=18.17 <21"
+  },
   "scripts": {
     "dev": "if [ -f /.dockerenv ]; then next dev; else echo 'Error: Please run this script inside a Docker container.' && exit 1; fi",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "verify:recovery": "node scripts/verify-public-recovery.mjs"
   },
   "dependencies": {
     "@dqbd/tiktoken": "^1.0.7",
